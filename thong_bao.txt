@@ -1,0 +1,21 @@
+# ================================================================
+# TIN CHO CHUÔNG THÔNG BÁO - TienIchExcel-NhanXetTuDong. Nhà cung cấp sửa tệp này trên GitHub, máy khách tự tải mỗi ngày một lần.
+# KHÔNG cần đóng gói lại add-in, KHÔNG cần sửa phien_ban.txt. Tệp này ai cũng xem được: không ghi thông tin khách hàng.
+#
+# Mỗi tin MỘT DÒNG, 9 phần cách nhau bằng dấu | (giống TheThucVanBan), thêm phần thứ 10 nếu chỉ báo cho một thẻ:
+#   TIN|mã|loại|từ ngày|đến ngày|bản áp dụng|tiêu đề|nội dung|liên kết|thẻ
+#
+#   mã          : chữ không dấu, số, gạch ngang; MỖI TIN MỘT MÃ RIÊNG. Đổi mã = khách được báo lại từ đầu.
+#   loại        : QUYDINH (quy định mới) | LOI (cảnh báo lỗi) | MEO (mẹo sử dụng) | TIN (tin của nhà cung cấp); khách tắt được MEO và TIN
+#   từ - đến    : ngày/tháng/năm, VD 31/01/2027. Để trống = không giới hạn. Ghi sai ngày thì tin KHÔNG hiện.
+#   bản áp dụng : để trống = mọi bản. VD: 3.3.2   hoặc  <=3.3.2   hoặc  >=3.3.2,<3.4.0
+#   tiêu đề     : dưới 70 chữ.   nội dung: \n = xuống dòng. Không dùng dấu | trong tiêu đề, nội dung.
+#   liên kết    : để trống, hoặc địa chỉ bắt đầu bằng https://
+#   thẻ         : bỏ trống = hiện ở cả hai thẻ; NX = chỉ thẻ Nhận xét; TI = chỉ thẻ Tiện ích Excel
+#
+# Dòng bắt đầu bằng # là ghi chú, add-in bỏ qua. Các dòng mẫu dưới đây: bỏ dấu # ở đầu và sửa lại để dùng.
+#TIN|loi-332|LOI||31/03/2027|3.3.2|Bản 3.3.2 có lỗi ở ...|Nên cập nhật lên bản mới.|
+#TIN|quy-dinh-moi|QUYDINH||31/12/2027||Tên quy định mới|Tóm tắt điểm mới.|https://...|NX
+#TIN|meo-ghep-ma|MEO||||Ghép dữ liệu theo mã, không cần VLOOKUP|Bấm Tra cứu và kiểm tra > Ghép theo mã.||TI
+#TIN|meo-doi-cau|MEO||||Đổi câu nhận xét cho một em|Bấm vào dòng của em đó, rồi bấm Đổi câu trong khung bên phải.||NX
+# ================================================================

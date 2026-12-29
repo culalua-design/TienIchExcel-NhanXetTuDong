@@ -1,0 +1,89 @@
+# QUY TẮC ĐÁNH GIÁ - nên sửa bằng nút Quy tắc đánh giá trong Excel (sửa bằng Notepad thì lưu dạng UTF-8). Dòng bắt đầu bằng # là ghi chú.
+PHIENBAN	2026.12.28.0000	Quy tắc kèm add-in	-
+# Cột ngăn cách bằng phím Tab. Mã mức: T = Hoàn thành tốt/Tốt, H = Hoàn thành, K = Khá, D = Đạt, C = Chưa hoàn thành/Chưa đạt.
+# Cấp: TH (khối 1-5), THCS (khối 6-9), THPT (khối 10-12).
+# LƯU Ý: các ngưỡng bên dưới là MẶC ĐỊNH THAM KHẢO. Nhà trường cần đối chiếu văn bản đang có hiệu lực và sửa tại đây.
+# DIEM: cấp, từ (>=), đến (<), mã mức
+DIEM	TH	9	10.01	T
+DIEM	TH	5	9	H
+DIEM	TH	0	5	C
+DIEM	THCS	8	10.01	T
+DIEM	THCS	6.5	8	K
+DIEM	THCS	5	6.5	D
+DIEM	THCS	0	5	C
+DIEM	THPT	8	10.01	T
+DIEM	THPT	6.5	8	K
+DIEM	THPT	5	6.5	D
+DIEM	THPT	0	5	C
+# MUC: cấp, chữ trong ô mức (viết không dấu, chữ thường), mã mức
+MUC	TH	hoan thanh tot	T
+MUC	TH	htt	T
+MUC	TH	t	T
+MUC	TH	hoan thanh	H
+MUC	TH	ht	H
+MUC	TH	h	H
+MUC	TH	chua hoan thanh	C
+MUC	TH	cht	C
+MUC	TH	c	C
+MUC	THCS	tot	T
+MUC	THCS	t	T
+MUC	THCS	kha	K
+MUC	THCS	k	K
+MUC	THCS	dat	D
+MUC	THCS	d	D
+MUC	THCS	chua dat	C
+MUC	THCS	cd	C
+MUC	THCS	c	C
+MUC	THPT	tot	T
+MUC	THPT	t	T
+MUC	THPT	kha	K
+MUC	THPT	k	K
+MUC	THPT	dat	D
+MUC	THPT	d	D
+MUC	THPT	chua dat	C
+MUC	THPT	cd	C
+MUC	THPT	c	C
+# TEN: cấp, mã mức, tên hiển thị
+TEN	TH	T	Hoàn thành tốt
+TEN	TH	H	Hoàn thành
+TEN	TH	C	Chưa hoàn thành
+TEN	THCS	T	Tốt
+TEN	THCS	K	Khá
+TEN	THCS	D	Đạt
+TEN	THCS	C	Chưa đạt
+TEN	THPT	T	Tốt
+TEN	THPT	K	Khá
+TEN	THPT	D	Đạt
+TEN	THPT	C	Chưa đạt
+# VANBAN: (chỉ để tham khảo) số hiệu, tên, ngày ban hành, ngày hiệu lực, phạm vi, ghi chú
+VANBAN	27/2020/TT-BGDĐT	Quy định đánh giá học sinh tiểu học	04/09/2020	20/10/2020	TH	-
+VANBAN	22/2021/TT-BGDĐT	Quy định đánh giá học sinh THCS, THPT	20/07/2021	05/09/2021	THCS,THPT	-
+VANBAN	89/2026/TT-BGDĐT	Sửa đổi, bổ sung Thông tư 27/2020 và 22/2021	16/10/2026	01/12/2026	TH,THCS,THPT	Không đổi mức đánh giá, ngưỡng điểm
+# MON: cấp, môn (* = mọi môn còn lại), các mã mức được dùng, DIEM = có đánh giá bằng điểm số / KHONG = chỉ bằng nhận xét
+MON	TH	*	T,H,C	DIEM
+MON	THCS	*	T,K,D,C	DIEM
+MON	THPT	*	T,K,D,C	DIEM
+MON	THCS	Giáo dục thể chất	D,C	KHONG
+MON	THCS	Nghệ thuật	D,C	KHONG
+MON	THCS	Âm nhạc	D,C	KHONG
+MON	THCS	Mĩ thuật	D,C	KHONG
+MON	THCS	Giáo dục địa phương	D,C	KHONG
+MON	THCS	Hoạt động trải nghiệm	D,C	KHONG
+MON	THPT	Giáo dục thể chất	D,C	KHONG
+MON	THPT	Nghệ thuật	D,C	KHONG
+MON	THPT	Âm nhạc	D,C	KHONG
+MON	THPT	Mĩ thuật	D,C	KHONG
+MON	THPT	Giáo dục địa phương	D,C	KHONG
+MON	THPT	Hoạt động trải nghiệm	D,C	KHONG
+# PCNL: mức của phẩm chất, năng lực: cấp, mã mức, chữ trong ô mức (cách nhau dấu ;), tên hiển thị
+PCNL	TH	T	t;tot	Tốt
+PCNL	TH	H	d;dat	Đạt
+PCNL	TH	C	c;can co gang;ccg;cdg;cc	Cần cố gắng
+PCNL	THCS	T	t;tot	Tốt
+PCNL	THCS	K	k;kha	Khá
+PCNL	THCS	D	d;dat	Đạt
+PCNL	THCS	C	cd;chua dat;c	Chưa đạt
+PCNL	THPT	T	t;tot	Tốt
+PCNL	THPT	K	k;kha	Khá
+PCNL	THPT	D	d;dat	Đạt
+PCNL	THPT	C	cd;chua dat;c	Chưa đạt
