@@ -1,0 +1,6 @@
+addin=3.3.2
+quytac=2026.12.28.0000
+tai=https://github.com/culalua-design/TienIchExcel-NhanXetTuDong/releases/latest
+tep=https://raw.githubusercontent.com/culalua-design/TienIchExcel-NhanXetTuDong/main/TienIchExcel-NhanXetTuDong_Setup_3.3.2.exe
+sha256=eb0b5c040b46578145e6eb3d4c7ae81b430151c983d6243ec474453f77b5ff29
+ghichu=Bản 3.3.2: khung nhận xét bên phải, kiểm tra và khóa khi chọn sai, chuông thông báo, cập nhật trong Excel.
