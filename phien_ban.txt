@@ -2,5 +2,5 @@ addin=3.3.3
 quytac=2026.12.28.0000
 tai=https://github.com/culalua-design/TienIchExcel-NhanXetTuDong/releases/latest
 tep=https://raw.githubusercontent.com/culalua-design/TienIchExcel-NhanXetTuDong/main/TienIchExcel-NhanXetTuDong_Setup_3.3.3.exe
-sha256=
-ghichu=Bản 3.3.3: khung nhận xét bên phải, kiểm tra và khóa khi chọn sai, chuông thông báo, cập nhật trong Excel.
+sha256=0a7248081bc6d5c580175119ec3ba1a310d151ff523cc712da19015c1d644273
+ghichu=Bản 3.3.3: sửa lỗi nhận xét bị trùng; sắp lại thẻ cho gọn (Thư viện, GVBM, GVCN hiện rõ; Thông báo gộp vào Hệ thống).
